@@ -5276,22 +5276,16 @@
 		(uuid "8d07a5cd-17e9-4475-b235-2d39295b39c7")
 	)
 	(junction
-		(at 81.28 66.04)
+		(at 180.34 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "977329ac-87fb-4b32-838b-44be8c893570")
+		(uuid "9b237c97-375a-4314-91f9-62fa908fb30c")
 	)
 	(junction
 		(at 74.93 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "995abe6f-a293-4754-80dd-b5020c325ff1")
-	)
-	(junction
-		(at 180.34 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b237c97-375a-4314-91f9-62fa908fb30c")
+		(uuid "9e316a33-6f20-4ed4-875e-0b616d90d28e")
 	)
 	(junction
 		(at 123.19 101.6)
@@ -5340,12 +5334,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce298a65-7db8-47e1-b4ac-cd3e1934362b")
-	)
-	(junction
-		(at 81.28 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce5b525e-7b32-4939-99d9-7334859f6d57")
 	)
 	(junction
 		(at 80.01 128.27)
@@ -5569,16 +5557,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 66.04) (xy 81.28 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f5ffbed-3efd-44af-a3e3-24d09728cfbc")
-	)
-	(wire
-		(pts
 			(xy 180.34 87.63) (xy 175.26 87.63)
 		)
 		(stroke
@@ -5739,16 +5717,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 73.66) (xy 81.28 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55750f7e-fb51-47b0-9292-3f7a6fcbefd5")
-	)
-	(wire
-		(pts
 			(xy 203.2 99.06) (xy 203.2 87.63)
 		)
 		(stroke
@@ -5899,7 +5867,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 66.04) (xy 100.33 66.04)
+			(xy 74.93 66.04) (xy 100.33 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5966,16 +5934,6 @@
 			(type default)
 		)
 		(uuid "6e4b71b6-ba39-4851-a2b3-cbaf5dfc9087")
-	)
-	(wire
-		(pts
-			(xy 81.28 73.66) (xy 81.28 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fd82236-177f-47b5-81de-d0040eb75697")
 	)
 	(wire
 		(pts
@@ -7443,7 +7401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 183.8452 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7502,7 +7460,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32cc9215-fa4d-4d9a-a13d-1b4e420c3408")
-		(property "Reference" "Neutral"
+		(property "Reference" "Neutral1"
 			(at 16.51 13.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7564,7 +7522,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "Neutral")
+					(reference "Neutral1")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35f003d1-ae2a-44ef-ad53-368645565acb")
-		(property "Reference" "120VAC"
+		(property "Reference" "120VAC1"
 			(at 30.48 15.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7721,7 +7679,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "120VAC")
+					(reference "120VAC1")
 					(unit 1)
 				)
 			)
@@ -8218,7 +8176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "473a1cc5-4e84-4780-82e8-837b063cd10d")
-		(property "Reference" "Ground"
+		(property "Reference" "Ground1"
 			(at 64.77 15.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8280,7 +8238,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "Ground")
+					(reference "Ground1")
 					(unit 1)
 				)
 			)
@@ -8719,7 +8677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 73.9648 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9163,87 +9121,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 81.28 69.85 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "725942f2-28e8-478a-af95-ee2da5be1042")
-		(property "Reference" "C2"
-			(at 80.01 62.484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100nF"
-			(at 78.74 64.262 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 80.3148 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 81.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5782efaa-e128-427d-bb18-90372ee2b652")
-		)
-		(pin "2"
-			(uuid "3f300c01-3f18-4b01-a54d-d46712b188ea")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 34.29 87.63 90)
 		(unit 1)
@@ -9264,7 +9141,7 @@
 				)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "22k"
 			(at 34.544 91.948 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10823,7 +10700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W5.0mm_P15.00mm_FKS3_FKP3"
 			(at 40.3352 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10892,7 +10769,7 @@
 				)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "22k"
 			(at 34.29 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11805,7 +11682,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W5.0mm_P15.00mm_FKS3_FKP3"
 			(at 93.98 160.3248 0)
 			(hide yes)
 			(show_name no)
@@ -12291,7 +12168,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 76.2 0)
+		(at 74.93 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12302,7 +12179,7 @@
 		(fields_autoplaced yes)
 		(uuid "f7f842e7-4bab-46e7-bcc0-8571937bb375")
 		(property "Reference" "#PWR05"
-			(at 81.28 82.55 0)
+			(at 74.93 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12313,7 +12190,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 81.28 0)
+			(at 74.93 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12323,7 +12200,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 76.2 0)
+			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12334,7 +12211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 76.2 0)
+			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12345,7 +12222,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 76.2 0)
+			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
