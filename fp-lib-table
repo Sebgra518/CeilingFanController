@@ -9,4 +9,5 @@
 	(lib (name "B72214S0151K101") (type "KiCad") (uri "${KIPRJMOD}/hardware/lib/footprints/B72214S0151K101.pretty") (options "") (descr ""))
 	(lib (name "BC33716BU") (type "KiCad") (uri "${KIPRJMOD}/hardware/lib/footprints/BC33716BU.pretty") (options "") (descr ""))
 	(lib (name "RC212-0.5-10M") (type "KiCad") (uri "${KIPRJMOD}/hardware/lib/footprints/RC212-0.5-10M.pretty") (options "") (descr ""))
+	(lib (name "MODULE_ESP32-C3_SUPERMINI_TH") (type "KiCad") (uri "${KIPRJMOD}/hardware/lib/footprints/MODULE_ESP32-C3_SUPERMINI_TH.pretty") (options "") (descr ""))
 )

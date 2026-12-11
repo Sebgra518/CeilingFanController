@@ -1,0 +1,16 @@
+(version 1)
+(rule "Mains to low voltage"
+  (constraint clearance (min 6mm))
+  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains'"))
+
+(rule "Fixed pin spacing"
+  (constraint clearance (min 0.6mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.insideCourtyard('U3') && B.insideCourtyard('U3')) || (A.insideCourtyard('U4') && B.insideCourtyard('U4')) || (A.insideCourtyard('K1') && B.insideCourtyard('K1')) || (A.insideCourtyard('K2') && B.insideCourtyard('K2')))"))
+
+(rule "Relay coil to contact"
+  (constraint clearance (min 3mm))
+  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains' && ((A.intersectsCourtyard('K1') && B.intersectsCourtyard('K1')) || (A.intersectsCourtyard('K2') && B.intersectsCourtyard('K2')))"))
+
+(rule "U3 pin escape"
+  (constraint clearance (min 0.6mm))
+  (condition "A.NetClass == 'Mains' && B.NetClass == 'Mains' && A.intersectsCourtyard('U3') && B.intersectsCourtyard('U3')"))

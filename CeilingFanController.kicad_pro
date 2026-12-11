@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +241,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -515,6 +528,15 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 2.0,
+        "name": "Mains",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -522,7 +544,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Mains",
+        "pattern": "*MAINS*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -530,7 +557,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../../home/sgraciano/Downloads/CeilingFanController.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -742,7 +769,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "${DNP}"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -785,7 +812,7 @@
         "uuid": "c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
       }
     ],
-    "used_designators": "#PWR1-17,120VAC1,C1-7,D1-4,F1-2,FL1,Ground1,J1-6,K1-2,Neutral1,PS1,Q1-2,R1-15,RV1,SW1,TP1-9,U1-6",
+    "used_designators": "#PWR1-19,120VAC1,C1-7,D1-4,F1-2,FL1,Ground1,J1-9,K1-2,Neutral1,PS1,Q1-2,R1-15,RV1,SW1,TP1-9,U1-6",
     "variants": []
   },
   "sheets": [

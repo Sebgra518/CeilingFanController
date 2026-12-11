@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "c6ef6873-2c39-4d7e-8fa6-7424e666c4b8")
 	(paper "A4")
+	(title_block
+		(title "ESP32 FAN Controller")
+	)
 	(lib_symbols
 		(symbol "B72214S0151K101:B72214S0151K101"
 			(pin_names
@@ -988,7 +991,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Screw_Terminal_01x01"
+		(symbol "Connector:Conn_01x05_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -999,7 +1002,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1008,8 +1011,8 @@
 					)
 				)
 			)
-			(property "Value" "Screw_Terminal_01x01"
-				(at 0 -2.54 0)
+			(property "Value" "Conn_01x05_Pin"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1040,7 +1043,311 @@
 					)
 				)
 			)
-			(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x05, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_Pin_1_1"
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Screw_Terminal_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1073,10 +1380,10 @@
 					)
 				)
 			)
-			(symbol "Screw_Terminal_01x01_1_1"
+			(symbol "Screw_Terminal_01x02_1_1"
 				(rectangle
 					(start -1.27 1.27)
-					(end 1.27 -1.27)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1099,7 +1406,31 @@
 				)
 				(polyline
 					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
 						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
 					)
 					(stroke
 						(width 0.1524)
@@ -1111,6 +1442,17 @@
 				)
 				(circle
 					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
 					(radius 0.635)
 					(stroke
 						(width 0.1524)
@@ -1138,15 +1480,30 @@
 						)
 					)
 				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
-				(offset 0.762)
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1154,8 +1511,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
+			(property "Reference" "J"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1164,8 +1521,8 @@
 					)
 				)
 			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1175,7 +1532,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 5.08 0 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1186,17 +1543,6 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1207,7 +1553,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "test point tp"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1218,7 +1564,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Pin* Test*"
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1229,24 +1575,44 @@
 					)
 				)
 			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
 					(stroke
-						(width 0)
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "TestPoint_1_1"
 				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5157,9 +5523,69 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Brown Wire\n"
+		(exclude_from_sim no)
+		(at 210.312 148.844 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "097494aa-bfea-443b-be32-127d741ccc2a")
+	)
+	(text "Red Wire\n"
+		(exclude_from_sim no)
+		(at 209.296 146.558 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4f3bca1e-ae0c-4c08-b4d0-c527a11754b7")
+	)
+	(text "Neutral\n"
+		(exclude_from_sim no)
+		(at 30.48 17.526 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6aaa495d-06b2-48f7-b371-f8e72a85c647")
+	)
+	(text "Note: Netural and Ground will link \nto motor with wirenuts"
+		(exclude_from_sim no)
+		(at 216.154 152.908 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "768c5ca7-f484-4b1e-8ab5-39900bd0a23c")
+	)
+	(text "For 10uF, 275V Capacitor"
+		(exclude_from_sim no)
+		(at 202.946 161.036 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cfc71502-c578-45b8-b092-0510f122820e")
+	)
+	(text "120VAC"
+		(exclude_from_sim no)
+		(at 27.94 17.526 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f1a9891e-b104-414d-8392-548c281db8a7")
+	)
 	(text "NTCLE413E2103F520L"
 		(exclude_from_sim no)
-		(at 231.14 102.362 0)
+		(at 211.074 98.552 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5174,34 +5600,22 @@
 		(uuid "01b9e782-f71e-4b42-8e46-0d8cd3609aa8")
 	)
 	(junction
-		(at 83.82 93.98)
+		(at 143.51 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "039a2a1d-696e-479e-ab29-dfd10c2df0e6")
+		(uuid "17535c47-d01a-4b81-bc7a-2eba916bda65")
 	)
 	(junction
-		(at 175.26 87.63)
+		(at 39.37 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "04eace73-1462-4bf4-a572-a143f816d501")
+		(uuid "2f2b0bcc-f869-40c4-9f66-c4e720d26e47")
 	)
 	(junction
-		(at 27.94 43.18)
+		(at 185.42 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "13421659-8e16-421e-9d13-5abab1734705")
-	)
-	(junction
-		(at 13.97 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1aee14c9-a2db-46d6-80a7-1c250ef19d62")
-	)
-	(junction
-		(at 12.7 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "29b372f0-524c-4d25-96ea-0038aff1d840")
+		(uuid "30b366f6-75f2-43b6-be5c-8c724bc87c64")
 	)
 	(junction
 		(at 12.7 71.12)
@@ -5216,12 +5630,6 @@
 		(uuid "334e832d-326b-4303-8218-c7e885610a61")
 	)
 	(junction
-		(at 100.33 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4437d15c-2519-4107-9074-8b62dc8298f4")
-	)
-	(junction
 		(at 162.56 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5234,43 +5642,79 @@
 		(uuid "53a5ccc7-f014-47c5-99ae-0e5835d9d7a2")
 	)
 	(junction
-		(at 33.02 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5896f084-4018-4805-89ef-15daa834cc1b")
-	)
-	(junction
-		(at 182.88 104.14)
+		(at 186.69 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "625237bf-91b1-4045-805a-a8e2010def77")
 	)
 	(junction
+		(at 27.94 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62fdafc1-b70c-43b7-a3d4-ff36968b5b6c")
+	)
+	(junction
+		(at 26.67 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68992e1f-5d84-4a21-b8e2-0584802490ef")
+	)
+	(junction
+		(at 123.19 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ab6b666-32eb-498b-8718-ce5afd8d9abf")
+	)
+	(junction
+		(at 85.09 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76ea8db3-38b9-4bc2-8c3d-2ab297e1a3f9")
+	)
+	(junction
+		(at 39.37 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78ad989e-cacc-4ae4-b526-413acbfd644c")
+	)
+	(junction
+		(at 142.24 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79994d50-9458-4a80-a93f-77840669ad2d")
+	)
+	(junction
+		(at 12.7 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b41aa46-f4a4-41c7-8dec-90cc7af05670")
+	)
+	(junction
 		(at 27.94 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7ea2883c-dcb9-4bdc-a229-ca528fe0842a")
+		(uuid "7fe0ab41-c666-495f-9dac-72ec7f4af286")
 	)
 	(junction
-		(at 39.37 63.5)
+		(at 187.96 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "83b77a44-ae86-49a3-b8b2-f5fd189df5c5")
+		(uuid "81d26081-0107-472c-832f-7b539409772a")
 	)
 	(junction
-		(at 33.02 175.26)
+		(at 40.64 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "841bf3c3-547b-4306-9482-c77f3c9eddb2")
+		(uuid "88216162-e311-4fd3-a012-f08fe63968ec")
 	)
 	(junction
-		(at 187.96 146.05)
+		(at 83.82 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8afae393-2452-40cd-9e39-9d3bb8060496")
+		(uuid "8cc25440-ae31-4fd8-8726-0f14e2e0ce76")
 	)
 	(junction
-		(at 195.58 104.14)
+		(at 199.39 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d07a5cd-17e9-4475-b235-2d39295b39c7")
@@ -5288,22 +5732,10 @@
 		(uuid "9e316a33-6f20-4ed4-875e-0b616d90d28e")
 	)
 	(junction
-		(at 123.19 101.6)
+		(at 33.02 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9f67d0d0-71d2-4833-b8de-5a9b86707919")
-	)
-	(junction
-		(at 115.57 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad7e10c6-5be3-43e4-8c62-e43e8fee80c0")
-	)
-	(junction
-		(at 107.95 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3204f2c-9482-4012-97ca-5fbc1b7847cf")
+		(uuid "a144a547-57fa-45d7-b2bc-fb79b84a8ed1")
 	)
 	(junction
 		(at 107.95 66.04)
@@ -5318,12 +5750,6 @@
 		(uuid "ba08720d-46de-413b-87b9-fc3cf38a0e05")
 	)
 	(junction
-		(at 187.96 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c70f4538-f82b-40e4-8099-94954b57bc21")
-	)
-	(junction
 		(at 39.37 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5336,10 +5762,22 @@
 		(uuid "ce298a65-7db8-47e1-b4ac-cd3e1934362b")
 	)
 	(junction
+		(at 130.81 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db2436b2-f4c1-4d67-aba1-34282007c80e")
+	)
+	(junction
 		(at 80.01 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e280b216-852d-4050-b0e9-759499ac3b4e")
+	)
+	(junction
+		(at 115.57 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5ff5698-8994-45ee-a0fc-0d15de71cf1b")
 	)
 	(junction
 		(at 162.56 106.68)
@@ -5354,26 +5792,40 @@
 		(uuid "efa6512d-aafc-436a-9b0a-69745f3eda71")
 	)
 	(junction
-		(at 27.94 63.5)
+		(at 33.02 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f879a655-e567-4ac5-b5f4-287ae6791e2c")
+		(uuid "f22c2ac4-3b39-4061-8b46-da77f5433ee6")
 	)
 	(junction
-		(at 152.4 144.78)
+		(at 27.94 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fa115002-b722-453f-a71e-327cc2817907")
+		(uuid "f74e9951-0656-4f81-a2e4-95815844793b")
+	)
+	(no_connect
+		(at 58.42 82.55)
+		(uuid "983e88d7-8ebc-43e1-8654-5f9a96ad17a4")
 	)
 	(wire
 		(pts
-			(xy 13.97 21.59) (xy 12.7 21.59)
+			(xy 29.21 104.14) (xy 31.75 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "03350119-325c-4408-8983-265c75278b00")
+		(uuid "016640de-e925-44c0-83cf-152894beac91")
+	)
+	(wire
+		(pts
+			(xy 36.83 146.05) (xy 33.02 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b2d980-42c5-4bc5-8d77-a82f30d6f559")
 	)
 	(wire
 		(pts
@@ -5387,7 +5839,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 83.82) (xy 143.51 87.63)
+			(xy 143.51 78.74) (xy 143.51 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5397,33 +5849,13 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 175.26) (xy 33.02 175.26)
+			(xy 36.83 132.08) (xy 142.24 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "06b1de5f-ca62-4cc3-8db2-714d5d1605f9")
-	)
-	(wire
-		(pts
-			(xy 152.4 144.78) (xy 152.4 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06de6ec2-7ca7-41dd-a95e-56a915bf77e7")
-	)
-	(wire
-		(pts
-			(xy 107.95 133.35) (xy 107.95 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08e8f9c4-ec53-45f1-9034-4d7647bdbaf4")
+		(uuid "060be234-b030-49e8-97f3-36edc9d9e687")
 	)
 	(wire
 		(pts
@@ -5437,7 +5869,27 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 132.08) (xy 95.25 121.92)
+			(xy 13.97 147.32) (xy 27.94 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a52f6bc-51ac-44f2-8fb8-0ff1df0f14f3")
+	)
+	(wire
+		(pts
+			(xy 17.78 175.26) (xy 33.02 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c6bad04-b1a2-48f0-a9ac-1521623684ef")
+	)
+	(wire
+		(pts
+			(xy 95.25 134.62) (xy 95.25 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5447,13 +5899,13 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 78.74) (xy 107.95 93.98)
+			(xy 40.64 77.47) (xy 39.37 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0fd017f1-d7c4-483b-9a2b-ffe06c307834")
+		(uuid "10b770e6-e392-4314-b3f5-cf010befc8a6")
 	)
 	(wire
 		(pts
@@ -5467,43 +5919,53 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 133.35) (xy 107.95 133.35)
+			(xy 27.94 147.32) (xy 27.94 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "14769cd6-c12b-4aa8-88ad-c31614e3c015")
+		(uuid "187da3e8-4c41-4d07-939b-da171aa10748")
 	)
 	(wire
 		(pts
-			(xy 107.95 119.38) (xy 83.82 119.38)
+			(xy 29.21 106.68) (xy 29.21 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17b743e3-8583-464d-b0ef-812c49fff8dd")
+		(uuid "189420d0-6a9c-4003-9b97-41041d43c2a1")
 	)
 	(wire
 		(pts
-			(xy 123.19 101.6) (xy 104.14 101.6)
+			(xy 21.59 130.81) (xy 21.59 179.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19f548c5-b002-4a9b-a62b-9a3d7457849e")
+		(uuid "19f64486-4587-47b7-afba-4ba82b32ef44")
 	)
 	(wire
 		(pts
-			(xy 53.34 85.09) (xy 170.18 85.09)
+			(xy 58.42 85.09) (xy 175.26 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "19fcfc8f-5c76-47d4-b6fa-f3341077bcef")
+	)
+	(wire
+		(pts
+			(xy 86.36 171.45) (xy 85.09 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aad7f0c-b982-49a3-b553-e6d650b44071")
 	)
 	(wire
 		(pts
@@ -5517,6 +5979,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 82.55) (xy 133.35 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c84f2ef-6752-405c-83dd-4a7c1c64558a")
+	)
+	(wire
+		(pts
 			(xy 128.27 186.69) (xy 147.32 186.69)
 		)
 		(stroke
@@ -5527,13 +5999,63 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 78.74) (xy 115.57 78.74)
+			(xy 107.95 78.74) (xy 109.22 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2030f5dc-ae84-4072-9ec8-0e73f5fd73a1")
+	)
+	(wire
+		(pts
+			(xy 19.05 96.52) (xy 19.05 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e1c1a6-431e-48a5-8b6f-f4ad7df13377")
+	)
+	(wire
+		(pts
+			(xy 33.02 175.26) (xy 33.02 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2248dca7-6c62-409d-93d2-f41b8e5d99ef")
+	)
+	(wire
+		(pts
+			(xy 26.67 93.98) (xy 83.82 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "228e9269-1791-4322-954c-852e396bc359")
+	)
+	(wire
+		(pts
+			(xy 187.96 148.59) (xy 198.12 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c0601d-4035-4f69-b2ab-5c8256d4abed")
+	)
+	(wire
+		(pts
+			(xy 24.13 130.81) (xy 24.13 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2579861c-8f5c-434e-86d6-a02dceba176f")
 	)
 	(wire
 		(pts
@@ -5547,33 +6069,43 @@
 	)
 	(wire
 		(pts
-			(xy 13.97 20.32) (xy 13.97 21.59)
+			(xy 171.45 148.59) (xy 187.96 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2e74dcba-1ece-4448-bb48-59a39ce0dc8f")
+		(uuid "2b5bbea2-1a4b-4ce0-8121-421d7467642b")
 	)
 	(wire
 		(pts
-			(xy 180.34 87.63) (xy 175.26 87.63)
+			(xy 26.67 130.81) (xy 26.67 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b5f88f5-b8a1-448f-ab13-1a19421c0d79")
+	)
+	(wire
+		(pts
+			(xy 142.24 132.08) (xy 142.24 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cf2cf05-2045-41bc-a489-e4bb2be63a0b")
+	)
+	(wire
+		(pts
+			(xy 162.56 87.63) (xy 180.34 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2fd0ed2b-3268-4a10-aeae-597a0e9625f5")
-	)
-	(wire
-		(pts
-			(xy 62.23 58.42) (xy 148.59 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3086cea2-3b96-4248-bbbc-0b6be65e872d")
 	)
 	(wire
 		(pts
@@ -5587,26 +6119,6 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 87.63) (xy 13.97 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "319c6951-3d53-4c26-8a43-4a0cf3a82a70")
-	)
-	(wire
-		(pts
-			(xy 33.02 175.26) (xy 33.02 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35305c40-4f53-422d-9c30-dd4bbb7befbf")
-	)
-	(wire
-		(pts
 			(xy 33.02 146.05) (xy 33.02 148.59)
 		)
 		(stroke
@@ -5617,33 +6129,13 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 87.63) (xy 162.56 87.63)
+			(xy 41.91 91.44) (xy 40.64 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "38109bee-b5ee-46a8-b2a8-273bc53842f3")
-	)
-	(wire
-		(pts
-			(xy 16.51 99.06) (xy 16.51 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39469a70-18df-413a-9103-6fa41a05ebfb")
-	)
-	(wire
-		(pts
-			(xy 62.23 20.32) (xy 62.23 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a4ef52f-2091-4bf3-9252-08761bf62622")
+		(uuid "393ecef4-4a2e-46db-ad88-5cb6f8e85bd6")
 	)
 	(wire
 		(pts
@@ -5657,7 +6149,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 87.63) (xy 180.34 87.63)
+			(xy 184.15 87.63) (xy 180.34 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5674,6 +6166,26 @@
 			(type default)
 		)
 		(uuid "3f34386d-53d7-4a96-be0a-b8d1ad8785a1")
+	)
+	(wire
+		(pts
+			(xy 24.13 106.68) (xy 24.13 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4276fff7-488e-4caa-a35d-096da32e8657")
+	)
+	(wire
+		(pts
+			(xy 21.59 99.06) (xy 115.57 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4577fd6f-7d87-4136-8fb5-8b0adf4b29ea")
 	)
 	(wire
 		(pts
@@ -5697,7 +6209,17 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 146.05) (xy 33.02 146.05)
+			(xy 83.82 66.04) (xy 107.95 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4749ecc9-f2ef-4457-a7e4-7ebf37bec6da")
+	)
+	(wire
+		(pts
+			(xy 17.78 146.05) (xy 33.02 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5707,7 +6229,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 85.09) (xy 170.18 96.52)
+			(xy 175.26 85.09) (xy 175.26 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5717,13 +6239,23 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 99.06) (xy 203.2 87.63)
+			(xy 184.15 101.6) (xy 184.15 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "567008a7-76c6-493d-9a5e-a2f7a2a5f2ed")
+	)
+	(wire
+		(pts
+			(xy 38.1 87.63) (xy 43.18 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57cf170c-be6b-46ce-844f-f56fa6ab7676")
 	)
 	(wire
 		(pts
@@ -5737,16 +6269,6 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 21.59) (xy 12.7 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58714795-d3f8-4adc-83e3-274ca0ceb97c")
-	)
-	(wire
-		(pts
 			(xy 157.48 146.05) (xy 157.48 147.32)
 		)
 		(stroke
@@ -5754,16 +6276,6 @@
 			(type default)
 		)
 		(uuid "58eb30c7-f8e5-44f1-af26-4cfafa294154")
-	)
-	(wire
-		(pts
-			(xy 104.14 186.69) (xy 120.65 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d6f883a-37ce-4868-976d-c8c8f7e1d85e")
 	)
 	(wire
 		(pts
@@ -5797,26 +6309,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 43.18) (xy 27.94 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fa703d7-16e9-493b-a3de-7eb742281653")
-	)
-	(wire
-		(pts
-			(xy 33.02 93.98) (xy 83.82 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6082a970-0a9e-4599-b914-fc2949b79ebc")
-	)
-	(wire
-		(pts
 			(xy 33.02 173.99) (xy 33.02 175.26)
 		)
 		(stroke
@@ -5837,17 +6329,17 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 77.47) (xy 185.42 135.89)
+			(xy 12.7 29.21) (xy 12.7 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "64120f10-b996-40c0-8a60-084b9a5d22e7")
+		(uuid "6249b579-5a41-45b3-ac2d-0e82ca819cb5")
 	)
 	(wire
 		(pts
-			(xy 158.75 104.14) (xy 182.88 104.14)
+			(xy 158.75 104.14) (xy 205.74 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5857,23 +6349,13 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 179.07) (xy 171.45 153.67)
+			(xy 171.45 179.07) (xy 171.45 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "668af970-376d-4a24-b5bb-046f3b6abdf4")
-	)
-	(wire
-		(pts
-			(xy 74.93 66.04) (xy 100.33 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66ddff9c-352c-43ba-9e7d-76a7987db65f")
 	)
 	(wire
 		(pts
@@ -5887,7 +6369,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 139.7) (xy 95.25 146.05)
+			(xy 95.25 142.24) (xy 95.25 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5897,13 +6379,23 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 146.05) (xy 187.96 146.05)
+			(xy 19.05 96.52) (xy 107.95 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c0142b4-8a36-4a0f-bd28-296e012fda0f")
+		(uuid "688240c3-412b-4db0-86ab-b4135b80a049")
+	)
+	(wire
+		(pts
+			(xy 27.94 63.5) (xy 27.94 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c405d7b-a66f-484c-b96d-9a312883fc5b")
 	)
 	(wire
 		(pts
@@ -5917,7 +6409,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 76.2) (xy 143.51 66.04)
+			(xy 143.51 71.12) (xy 143.51 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5937,33 +6429,53 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 96.52) (xy 35.56 114.3)
+			(xy 27.94 27.94) (xy 27.94 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70aa4d6c-f674-4205-a345-509f6ab819b3")
+		(uuid "70f8f914-07c3-4150-8747-668f3bdad696")
 	)
 	(wire
 		(pts
-			(xy 148.59 58.42) (xy 148.59 77.47)
+			(xy 15.24 90.17) (xy 15.24 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77a1939f-26d5-4bf0-8c57-73a85d9bfa4d")
+		(uuid "72536aee-ff5a-46eb-8af0-c75f387984ff")
 	)
 	(wire
 		(pts
-			(xy 35.56 96.52) (xy 107.95 96.52)
+			(xy 187.96 148.59) (xy 187.96 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77a4b3e9-2f8d-4acf-be81-da8263e19f52")
+		(uuid "76d9a496-6743-4adb-83cd-df38b6eccfe0")
+	)
+	(wire
+		(pts
+			(xy 30.48 27.94) (xy 30.48 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78587778-8e54-446e-8369-c8b1a7779afe")
+	)
+	(wire
+		(pts
+			(xy 93.98 161.29) (xy 95.25 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799bba28-391f-4c28-97b9-c6f6681f10be")
 	)
 	(wire
 		(pts
@@ -5977,33 +6489,33 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 186.69) (xy 17.78 186.69)
+			(xy 44.45 121.92) (xy 45.72 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7adc52ae-ceab-4aba-919e-e2fac350ac7b")
+		(uuid "7abc3e70-7999-4816-9472-c94279d5ed3a")
 	)
 	(wire
 		(pts
-			(xy 143.51 66.04) (xy 107.95 66.04)
+			(xy 82.55 161.29) (xy 85.09 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b50c104-e3ad-4b91-ad68-2e52337462e2")
+		(uuid "847b6fc5-8069-4904-b531-35b7c9f82080")
 	)
 	(wire
 		(pts
-			(xy 27.94 82.55) (xy 27.94 148.59)
+			(xy 31.75 104.14) (xy 31.75 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83fb59ed-64d3-456f-91f3-2bbf56279edd")
+		(uuid "8563b92d-0c37-464d-9992-91593b7ddce4")
 	)
 	(wire
 		(pts
@@ -6027,17 +6539,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 153.67) (xy 199.39 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8912f7f3-e00f-494c-bf02-33012abe95e4")
-	)
-	(wire
-		(pts
-			(xy 22.86 165.1) (xy 22.86 175.26)
+			(xy 17.78 165.1) (xy 17.78 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6064,6 +6566,16 @@
 			(type default)
 		)
 		(uuid "8cd3bee2-31c1-44ae-aa2e-1124929d19e6")
+	)
+	(wire
+		(pts
+			(xy 13.97 130.81) (xy 13.97 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf7aa92-d6b3-46d8-ad0a-09c473d98ea4")
 	)
 	(wire
 		(pts
@@ -6097,7 +6609,17 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 146.05) (xy 199.39 146.05)
+			(xy 27.94 50.8) (xy 27.94 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90873064-7375-4bf1-9fce-9874e1772a75")
+	)
+	(wire
+		(pts
+			(xy 157.48 146.05) (xy 185.42 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6107,13 +6629,33 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 119.38) (xy 83.82 93.98)
+			(xy 85.09 161.29) (xy 86.36 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98528943-8d6e-4088-8842-681b4c64f14c")
+		(uuid "90ba5be4-abfd-4cad-a3f5-30f6c74c29b7")
+	)
+	(wire
+		(pts
+			(xy 24.13 101.6) (xy 123.19 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95831705-5f0a-4815-8f06-0da5f2141978")
+	)
+	(wire
+		(pts
+			(xy 29.21 138.43) (xy 29.21 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95e50b9f-e88b-493d-aa12-9169862bb6f8")
 	)
 	(wire
 		(pts
@@ -6127,33 +6669,43 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 104.14) (xy 205.74 104.14)
+			(xy 185.42 146.05) (xy 185.42 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9eb964c8-e56f-421c-8f69-3a1773b07245")
+		(uuid "9f26a512-e5b3-4e41-a62c-cb1d536d79a6")
 	)
 	(wire
 		(pts
-			(xy 107.95 93.98) (xy 83.82 93.98)
+			(xy 64.77 149.86) (xy 64.77 186.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a2675e36-385e-4d3a-a2eb-b4cd0f525468")
+		(uuid "a1f332b4-6935-43f5-97ad-817f91382158")
 	)
 	(wire
 		(pts
-			(xy 148.59 77.47) (xy 185.42 77.47)
+			(xy 36.83 132.08) (xy 36.83 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a4703117-1506-4cec-9ce5-0d679f9dab9a")
+		(uuid "a201c897-589b-49c3-acb4-d2d98580d0e5")
+	)
+	(wire
+		(pts
+			(xy 38.1 82.55) (xy 39.37 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e65d70-d77d-465d-8616-f59fadf8da45")
 	)
 	(wire
 		(pts
@@ -6177,13 +6729,43 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 78.74) (xy 137.16 78.74)
+			(xy 130.81 82.55) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f55a07-31fc-457f-b1a7-c9f67ad1ca06")
+	)
+	(wire
+		(pts
+			(xy 130.81 78.74) (xy 127 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ad753202-7692-4134-a7ff-a2585ed5c2a8")
+	)
+	(wire
+		(pts
+			(xy 12.7 50.8) (xy 12.7 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae837aac-bcab-4ed5-9d45-4b34822097d4")
+	)
+	(wire
+		(pts
+			(xy 27.94 44.45) (xy 27.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae9bb446-45e3-4b46-92be-1174e3512fac")
 	)
 	(wire
 		(pts
@@ -6197,7 +6779,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 78.74) (xy 137.16 80.01)
+			(xy 130.81 78.74) (xy 130.81 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6217,7 +6799,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 161.29) (xy 73.66 161.29)
+			(xy 74.93 161.29) (xy 73.66 161.29)
 		)
 		(stroke
 			(width 0)
@@ -6227,17 +6809,7 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 71.12) (xy 12.7 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b494bf22-b73c-4b9d-82f4-08600c47a47d")
-	)
-	(wire
-		(pts
-			(xy 22.86 157.48) (xy 22.86 146.05)
+			(xy 17.78 157.48) (xy 17.78 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6267,6 +6839,26 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 66.04) (xy 83.82 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa391a7-0cc1-4071-ad25-3e9d769a2192")
+	)
+	(wire
+		(pts
+			(xy 64.77 186.69) (xy 120.65 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beae78a0-1dae-4638-83b8-ab0ff6c4d75c")
+	)
+	(wire
+		(pts
 			(xy 152.4 175.26) (xy 152.4 181.61)
 		)
 		(stroke
@@ -6287,16 +6879,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 161.29) (xy 95.25 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c12f0198-812b-454f-9d39-8db157b4cb47")
-	)
-	(wire
-		(pts
 			(xy 45.72 66.04) (xy 44.45 66.04)
 		)
 		(stroke
@@ -6304,16 +6886,6 @@
 			(type default)
 		)
 		(uuid "c1e6a3a0-48e5-45e8-9ebb-1468b1fd300d")
-	)
-	(wire
-		(pts
-			(xy 104.14 101.6) (xy 104.14 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1f58593-4151-4cdc-bcc6-82f64a919f73")
 	)
 	(wire
 		(pts
@@ -6327,13 +6899,23 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 20.32) (xy 27.94 24.13)
+			(xy 21.59 186.69) (xy 27.94 186.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c6f77309-9db3-471f-8e0b-b76180837c2e")
+		(uuid "c3e50141-3a21-4883-9c75-f755415c834b")
+	)
+	(wire
+		(pts
+			(xy 26.67 93.98) (xy 26.67 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6456c86-6da8-45c2-8531-1eee87bc93a9")
 	)
 	(wire
 		(pts
@@ -6347,13 +6929,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 104.14) (xy 195.58 104.14)
+			(xy 107.95 66.04) (xy 143.51 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca8cdf9d-10cc-444b-9923-d5185d52bb54")
+		(uuid "c82c343c-9255-478e-9394-0d8ebb22e3e2")
 	)
 	(wire
 		(pts
@@ -6387,7 +6969,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 99.06) (xy 203.2 99.06)
+			(xy 205.74 101.6) (xy 184.15 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6397,33 +6979,13 @@
 	)
 	(wire
 		(pts
-			(xy 12.7 43.18) (xy 12.7 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6bc4ac5-47c2-4dea-bcf1-ba1ad53a5b1b")
-	)
-	(wire
-		(pts
-			(xy 170.18 96.52) (xy 162.56 96.52)
+			(xy 175.26 96.52) (xy 162.56 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d805042a-3fba-4be1-a3dc-ccf92d38ed56")
-	)
-	(wire
-		(pts
-			(xy 171.45 153.67) (xy 187.96 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8d75872-aabe-4668-96f6-2904997742c4")
 	)
 	(wire
 		(pts
@@ -6437,13 +6999,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 63.5) (xy 39.37 63.5)
+			(xy 27.94 90.17) (xy 15.24 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d93c32f4-53b7-45e7-b0e0-be0474a289f2")
+		(uuid "da51d9f5-ab8c-4ce0-a3f3-d69fe34b2340")
 	)
 	(wire
 		(pts
@@ -6457,7 +7019,37 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 66.04) (xy 100.33 66.04)
+			(xy 185.42 146.05) (xy 198.12 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcc0b134-5c63-4c8f-876d-4c9b5b9297f3")
+	)
+	(wire
+		(pts
+			(xy 143.51 82.55) (xy 143.51 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd072b10-f710-4b03-afe0-170f55dc1c18")
+	)
+	(wire
+		(pts
+			(xy 140.97 82.55) (xy 143.51 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfad6695-9698-4d7a-9805-742de1a16f67")
+	)
+	(wire
+		(pts
+			(xy 74.93 66.04) (xy 83.82 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6467,37 +7059,37 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 146.05) (xy 33.02 93.98)
+			(xy 21.59 106.68) (xy 21.59 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e1205cd4-dfd7-4054-af21-5cc6dc0be7f4")
+		(uuid "e0ff2e83-0f34-464a-935a-ed8532b5d85a")
 	)
 	(wire
 		(pts
-			(xy 185.42 135.89) (xy 199.39 135.89)
+			(xy 12.7 29.21) (xy 30.48 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e30d5bd8-7195-4968-91b5-4b4e9e485bf0")
+		(uuid "e2d515f9-4062-4220-9702-2489ec1f4283")
 	)
 	(wire
 		(pts
-			(xy 16.51 99.06) (xy 115.57 99.06)
+			(xy 24.13 149.86) (xy 64.77 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e78ceaa0-4324-4cc8-bf1f-38aae7594530")
+		(uuid "e46ca81e-08e6-40b4-af86-c551bde0d56b")
 	)
 	(wire
 		(pts
-			(xy 123.19 78.74) (xy 125.73 78.74)
+			(xy 116.84 78.74) (xy 119.38 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6507,13 +7099,33 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 186.69) (xy 27.94 186.69)
+			(xy 19.05 137.16) (xy 19.05 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec2d73a2-f62c-4b5b-9456-fbb2e8907541")
+		(uuid "e79404cb-3c90-4cdf-93cc-5f8392404fb3")
+	)
+	(wire
+		(pts
+			(xy 39.37 82.55) (xy 43.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8dafe15-1247-4912-9f7a-24c961b2b037")
+	)
+	(wire
+		(pts
+			(xy 35.56 137.16) (xy 35.56 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed7773a6-2be2-4f97-9ea2-91a0b1f87ae4")
 	)
 	(wire
 		(pts
@@ -6547,16 +7159,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 121.92) (xy 45.72 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1e1e290-924e-477b-89b2-c5ff05c2340e")
-	)
-	(wire
-		(pts
 			(xy 73.66 128.27) (xy 73.66 134.62)
 		)
 		(stroke
@@ -6577,6 +7179,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 63.5) (xy 44.45 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4700030-0c58-49c9-9258-9a3159fa9266")
+	)
+	(wire
+		(pts
 			(xy 107.95 66.04) (xy 107.95 78.74)
 		)
 		(stroke
@@ -6587,23 +7199,33 @@
 	)
 	(wire
 		(pts
-			(xy 13.97 87.63) (xy 30.48 87.63)
+			(xy 27.94 82.55) (xy 27.94 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f5a269-659c-4cad-bc4e-756d31fec016")
+	)
+	(wire
+		(pts
+			(xy 19.05 137.16) (xy 35.56 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f96cb561-3ccf-4bdb-98b8-35c7e91052ff")
+	)
+	(wire
+		(pts
+			(xy 12.7 87.63) (xy 30.48 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fa748c6c-e1af-4b30-b36b-3291f32a69c2")
-	)
-	(wire
-		(pts
-			(xy 27.94 31.75) (xy 27.94 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa9ca9fe-098b-4aec-a923-5895e6a8fb1d")
 	)
 	(wire
 		(pts
@@ -6614,6 +7236,226 @@
 			(type default)
 		)
 		(uuid "fd7987ec-f753-4b2f-ac1b-0318fc5dd313")
+	)
+	(label "NEUTRAL_R4"
+		(at 41.91 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01f21ab2-0847-465c-a137-9b40f1778313")
+	)
+	(label "GPIO_6"
+		(at 95.9597 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09a83ad7-af2e-4f0d-a5a0-4c1f1ba902e4")
+	)
+	(label "GPIO_5"
+		(at 101.6 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15d327fc-c327-4f74-9d0d-8b908fa45de1")
+	)
+	(label "MAINS_RELAY2_1"
+		(at 165.1 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d2f0f95-31db-471c-8da2-311c4109821b")
+	)
+	(label "MAINS_NEUTRAL"
+		(at 12.7 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e4593e3-c1f2-4816-8c7c-f7308abfdc30")
+	)
+	(label "MAINS_HOT_F2"
+		(at 44.45 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b5766d7-8c3e-4052-a5dc-d57df1bf622f")
+	)
+	(label "TRIAC"
+		(at 110.49 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41fcf1d3-ecaf-474e-b454-d476c6f7756a")
+	)
+	(label "HOT_R5"
+		(at 40.64 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ffd30a5-5f8b-4a3a-aaac-35477c8877aa")
+	)
+	(label "GND_R"
+		(at 29.21 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58cb3135-62b0-4ae0-9e1e-5fbc57749a73")
+	)
+	(label "RELAY1"
+		(at 46.99 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60a9b587-7847-4ae2-b07d-8be07607a144")
+	)
+	(label "MAINS_RELAY2_2"
+		(at 171.45 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60e71570-c13a-479e-a73d-5a688d9876ba")
+	)
+	(label "MAINS_SNUBBER"
+		(at 86.36 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6547d775-7e51-432a-9cd5-7d0f9e9a5f07")
+	)
+	(label "GPIO_7_R"
+		(at 24.13 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "815c1ea8-ed0a-476d-995e-e93c49460f0a")
+	)
+	(label "GPIO_7"
+		(at 91.44 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84969456-46ab-406b-87d8-ccf7d745066d")
+	)
+	(label "GPIO_5_R"
+		(at 19.05 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a620e4ce-101d-4c3a-b019-925cd8106cb2")
+	)
+	(label "GPIO_6_R"
+		(at 21.59 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba14bae0-c3b1-4f27-b178-f5588245c266")
+	)
+	(label "MAINS_HOT"
+		(at 27.94 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce60d7c4-9d95-414f-a91e-50c8ddf2d341")
+	)
+	(label "MAINS_HOT_F1"
+		(at 27.94 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d15a0683-0c93-46d4-8f3d-346924a296c7")
+	)
+	(label "5V_R"
+		(at 29.21 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dbddc06d-dd5c-4828-80ac-a4eedc03ac09")
+	)
+	(label "MAINS_HOT_R"
+		(at 13.97 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb3441f5-0224-4edb-a318-4f87396edc1d")
+	)
+	(label "5V"
+		(at 64.77 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0e270bb-6579-40bc-aa0e-848d54c77b10")
+	)
+	(label "MOC"
+		(at 80.01 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f680b672-da93-4cc1-b4f8-e4f973e6c174")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -6626,7 +7468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "017ad0c5-80b8-4c52-b219-694e148264a3")
-		(property "Reference" "R4"
+		(property "Reference" "R12"
 			(at 109.474 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,7 +7490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MOC3023:DIP762W48P254L889H508Q6"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 106.172 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -6690,7 +7532,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R4")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -6698,7 +7540,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 22.86 161.29 270)
+		(at 17.78 161.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6708,7 +7550,7 @@
 		(dnp no)
 		(uuid "063a86c1-d35c-4a8f-b566-af48347b1bdf")
 		(property "Reference" "D1"
-			(at 20.574 156.972 90)
+			(at 15.494 156.972 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6719,7 +7561,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 15.494 158.496 90)
+			(at 10.414 158.496 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6730,7 +7572,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 22.86 161.29 0)
+			(at 17.78 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,7 +7583,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 22.86 161.29 0)
+			(at 17.78 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,7 +7594,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 22.86 161.29 0)
+			(at 17.78 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6763,7 +7605,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 22.86 161.29 0)
+			(at 17.78 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6774,7 +7616,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 22.86 161.29 0)
+			(at 17.78 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6801,7 +7643,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N5819")
-		(at 143.51 80.01 90)
+		(at 143.51 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6809,10 +7651,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "06e9a834-6d82-4f35-afa9-bd45d155cda2")
 		(property "Reference" "D4"
-			(at 146.05 79.0574 90)
+			(at 139.7 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6823,7 +7664,7 @@
 			)
 		)
 		(property "Value" "1N5819"
-			(at 146.05 81.5974 90)
+			(at 134.874 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6834,7 +7675,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 147.955 80.01 0)
+			(at 147.955 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6845,7 +7686,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
-			(at 143.51 80.01 0)
+			(at 143.51 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6856,7 +7697,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Barrier Rectifier Diode, DO-41"
-			(at 143.51 80.01 0)
+			(at 143.51 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6883,7 +7724,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 187.96 149.86 0)
+		(at 137.16 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6891,32 +7732,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c167af3-4ae4-44f4-8db5-03d5117db3ae")
-		(property "Reference" "C4"
-			(at 191.77 148.5899 0)
+		(uuid "082880bb-3b6d-4f49-ac42-847c91b19bbd")
+		(property "Reference" "C5"
+			(at 137.16 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10uF, 250VAC"
-			(at 191.77 151.1299 0)
+		(property "Value" "100nF"
+			(at 137.414 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 188.9252 153.67 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 140.97 81.5848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6927,7 +7765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 149.86 0)
+			(at 137.16 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +7776,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 187.96 149.86 0)
+			(at 137.16 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,15 +7787,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6cdce6e8-30db-46cd-abe2-af816f669101")
+			(uuid "20366671-1055-4e22-b1e3-600342cdaa24")
 		)
 		(pin "2"
-			(uuid "396612d6-56ef-4d31-b683-9451558563c2")
+			(uuid "dccf20c9-878c-48b2-bdc1-69508c3a48b0")
 		)
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7073,7 +7911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RELAY_G5LE-1 DC5_OMR"
+		(property "Footprint" "G5LE-14 DC5:RELAY_G5LE-1 DC5_OMR"
 			(at 157.48 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7133,8 +7971,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 204.47 146.05 0)
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 203.2 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7142,10 +7980,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "19bd2487-ae2e-4379-83fe-a3b0c94e7604")
-		(property "Reference" "J2"
-			(at 207.01 144.7799 0)
+		(uuid "1860d153-987b-4abd-9d4e-1f19bb533cdd")
+		(property "Reference" "J3"
+			(at 193.294 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7155,8 +7992,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Red Wire"
-			(at 207.01 147.3199 0)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 193.294 143.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7166,8 +8003,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 204.47 146.05 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,7 +8015,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 146.05 0)
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,87 +8025,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 204.47 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6e918908-6a1b-485f-9601-8b8e70385d93")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 210.82 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c27c42d-3a39-43c8-91c0-fb064ede60fa")
-		(property "Reference" "J5"
-			(at 213.36 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "NTC+"
-			(at 213.36 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 210.82 99.06 0)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7279,12 +8037,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e169688e-ef7e-4eac-9a15-75463cee7628")
+			(uuid "e3cfcbba-dab4-4a6b-82a8-d82905d64f79")
+		)
+		(pin "2"
+			(uuid "86ac19fa-7cc4-45b8-9cfc-245fa812fb19")
 		)
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -7292,7 +8053,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 53.34 87.63 0)
+		(at 58.42 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7302,7 +8063,7 @@
 		(dnp no)
 		(uuid "1eb4bc13-92e4-4ce1-b25a-70c619cb6cb7")
 		(property "Reference" "#PWR08"
-			(at 53.34 93.98 0)
+			(at 58.42 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +8074,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 91.186 0)
+			(at 58.42 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7323,7 +8084,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 87.63 0)
+			(at 58.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7334,7 +8095,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 87.63 0)
+			(at 58.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7345,7 +8106,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 87.63 0)
+			(at 58.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7369,7 +8130,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 107.95 0)
+		(at 186.69 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7377,10 +8138,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2c66d45e-405f-4f8c-9930-7dc222a3e73a")
-		(property "Reference" "C6"
-			(at 186.69 106.6799 0)
+		(property "Reference" "C4"
+			(at 190.5 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7391,7 +8151,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 186.69 109.2199 0)
+			(at 190.5 108.712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7401,8 +8161,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 183.8452 111.76 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 187.6552 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7413,7 +8173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 107.95 0)
+			(at 186.69 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +8184,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 182.88 107.95 0)
+			(at 186.69 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7443,86 +8203,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 13.97 15.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "32cc9215-fa4d-4d9a-a13d-1b4e420c3408")
-		(property "Reference" "Neutral1"
-			(at 16.51 13.9699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x01"
-			(at 15.748 22.606 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 13.97 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 13.97 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 13.97 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58b142d5-40dd-4ac1-887f-e8eaf31586db")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "Neutral1")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -7530,7 +8211,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 80.01 0)
+		(at 130.81 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7540,7 +8221,7 @@
 		(dnp no)
 		(uuid "32cc9ad9-1c72-4509-bb60-4a9de92932ab")
 		(property "Reference" "#PWR012"
-			(at 137.16 86.36 0)
+			(at 130.81 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7551,7 +8232,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 83.566 0)
+			(at 130.81 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7561,7 +8242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 80.01 0)
+			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7572,7 +8253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 80.01 0)
+			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7583,7 +8264,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 80.01 0)
+			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7606,8 +8287,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 27.94 15.24 90)
+		(lib_id "Connector:Conn_01x05_Pin")
+		(at 24.13 125.73 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7615,33 +8297,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35f003d1-ae2a-44ef-ad53-368645565acb")
-		(property "Reference" "120VAC1"
-			(at 30.48 15.2399 90)
+		(uuid "3b05a2f8-5624-4d7e-8fb5-af2569681c25")
+		(property "Reference" "J6"
+			(at 24.13 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x01"
-			(at 30.48 16.5099 90)
-			(hide yes)
+		(property "Value" "Conn_01x05_Pin"
+			(at 24.13 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 27.94 15.24 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 24.13 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7652,7 +8330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 15.24 0)
+			(at 24.13 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,8 +8340,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 27.94 15.24 0)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 24.13 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7672,93 +8350,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "4"
+			(uuid "5f9628e3-a9b5-45bb-9cfe-874af9a617ee")
+		)
+		(pin "5"
+			(uuid "32e72346-248e-4da7-abd5-72b0e04a29c2")
+		)
+		(pin "3"
+			(uuid "baa0e866-9743-4fbb-a027-f21f59a88fc9")
 		)
 		(pin "1"
-			(uuid "62ee59f5-19f0-4dc2-943a-dbe8786b4402")
+			(uuid "7ccd819e-57c5-449f-839c-6e43c93df76d")
+		)
+		(pin "2"
+			(uuid "5d435737-1ae2-4b4f-bb80-fc670651fb8b")
 		)
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "120VAC1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 13.97 92.71 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38a70bdc-f77e-4a31-8e96-5697f89c8299")
-		(property "Reference" "J3"
-			(at 16.51 91.4399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "White Wire"
-			(at 16.51 93.9799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 13.97 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 13.97 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 13.97 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36e978ee-e055-42ac-9c78-0d0f42ca14c6")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J3")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -7798,7 +8409,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "BC33716BU:TO92127P476H533-3"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
 			(at 149.86 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -8019,7 +8630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3faa3796-95da-46a4-9934-f11b0f167594")
-		(property "Reference" "R5"
+		(property "Reference" "R15"
 			(at 41.91 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,7 +8650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MOC3023:DIP762W48P254L889H508Q6"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 41.91 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8692,171 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R5")
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 210.82 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ffe577c-55e4-4590-b03e-049a0aea0f33")
+		(property "Reference" "J2"
+			(at 213.36 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 213.36 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4201ea45-6c38-45e6-9202-2d890fa0082d")
+		)
+		(pin "2"
+			(uuid "b42564d7-662a-4574-a556-65c76264f0e5")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 27.94 22.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46bc331c-7dc8-4164-b711-5546fbdd0301")
+		(property "Reference" "J1"
+			(at 33.02 21.5899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 33.02 24.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 27.94 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "566e0161-6442-4eaf-ab02-1ffd92d8c8cc")
+		)
+		(pin "2"
+			(uuid "3758ccae-c728-4cb3-8854-2272d2061132")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -8165,86 +8940,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 62.23 15.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "473a1cc5-4e84-4780-82e8-837b063cd10d")
-		(property "Reference" "Ground1"
-			(at 64.77 15.2399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x01"
-			(at 64.77 16.5099 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 62.23 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1caa20c5-a338-471c-a51f-50acd2d58100")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "Ground1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "HLK-5M05:HLK-5M05")
 		(at 58.42 68.58 0)
 		(unit 1)
@@ -8275,7 +8970,7 @@
 				)
 			)
 		)
-		(property "Footprint" "HLK-5M05:CONV_HLK-5M05"
+		(property "Footprint" "CONV_HLK-5M05:CONV_HLK-5M05"
 			(at 58.42 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8485,7 +9180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RELAY_G5LE-1A DC5_OMR"
+		(property "Footprint" "G5LE_1A4_DC5:RELAY_G5LE-1A DC5_OMR"
 			(at 38.1 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8536,6 +9231,83 @@
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
 					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57d7cbbb-b733-44ec-8df4-455c79be6593")
+		(property "Reference" "#PWR018"
+			(at 44.45 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 44.45 125.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f486bbb-84d4-4a7b-b9ed-bd303d08c95c")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8655,7 +9427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c61a412-c987-48dd-9c8b-bd86599b2eb7")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 73.914 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +9491,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "C3")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -8737,7 +9509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c72348d-013c-467a-b971-d29fd7630110")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 124.46 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8757,7 +9529,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 124.46 188.468 90)
 			(hide yes)
 			(show_name no)
@@ -8799,7 +9571,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R8")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -8828,14 +9600,15 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 152.4 196.85 0)
+		(property "Value" "GND_R"
+			(at 154.94 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8885,7 +9658,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 195.58 107.95 180)
+		(at 199.39 107.95 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8894,8 +9667,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69498829-c650-4348-9e82-019daa15b918")
-		(property "Reference" "R15"
-			(at 197.104 106.68 0)
+		(property "Reference" "R8"
+			(at 200.914 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8906,7 +9679,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 197.104 109.22 0)
+			(at 200.914 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8916,8 +9689,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 197.358 107.95 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 201.168 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8928,7 +9701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 107.95 0)
+			(at 199.39 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,7 +9712,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 195.58 107.95 0)
+			(at 199.39 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,163 +9731,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 100.33 66.04 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6efd901d-3060-40e2-be7c-0ce633248283")
-		(property "Reference" "TP1"
-			(at 98.806 62.738 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "5V TestPoint"
-			(at 94.996 64.516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 100.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e461fd0-721f-48c3-b16c-aac90517883e")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 44.45 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f62930a-ce69-4b66-a44f-717195847a91")
-		(property "Reference" "#PWR07"
-			(at 44.45 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 44.45 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 44.45 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29dbc6ac-a62c-407c-8e9c-f44380a865a3")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "#PWR07")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -9131,7 +9748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74c7ce3d-547f-4719-8c86-7234e48e4670")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 34.544 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9141,7 +9758,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22k, 2W"
 			(at 34.544 91.948 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9151,7 +9768,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P20.32mm_Horizontal"
 			(at 34.29 89.408 90)
 			(hide yes)
 			(show_name no)
@@ -9193,7 +9810,84 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R3")
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89c8ca9b-15e8-46f5-829c-db79940abb11")
+		(property "Reference" "#PWR019"
+			(at 29.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 29.21 141.986 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b263133-9243-4666-96b2-688e4766ccb5")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9230,7 +9924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Fuse:Fuseholder_Clip-6.3x32mm_Littelfuse_122_Inline_P34.21x7.62mm_D2.54mm_Horizontal"
 			(at 33.02 65.278 90)
 			(hide yes)
 			(show_name no)
@@ -9280,7 +9974,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 135.89 0)
+		(at 95.25 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9290,18 +9984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91fb14c3-2671-4134-9f4f-08f80f4bef9a")
-		(property "Reference" "R7"
-			(at 97.79 134.6199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330R"
+		(property "Reference" "R3"
 			(at 97.79 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,8 +9995,19 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 93.472 135.89 90)
+		(property "Value" "330R, 2W"
+			(at 97.79 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P20.32mm_Horizontal"
+			(at 93.472 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9324,7 +10018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 135.89 0)
+			(at 95.25 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,7 +10029,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 135.89 0)
+			(at 95.25 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9354,7 +10048,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R7")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9362,7 +10056,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 21.59 186.69 90)
+		(at 21.59 182.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9370,30 +10064,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "93786891-9c15-40dc-b0ab-c68ae4149b7f")
-		(property "Reference" "R12"
-			(at 21.59 180.34 90)
+		(property "Reference" "R6"
+			(at 17.526 181.356 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "1k"
-			(at 21.59 182.88 90)
+			(at 17.526 183.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 21.59 188.468 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 23.368 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9404,7 +10099,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 186.69 0)
+			(at 21.59 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9415,7 +10110,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 21.59 186.69 0)
+			(at 21.59 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9434,7 +10129,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R12")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9451,7 +10146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96515cb3-8d36-4225-a272-e2f1f8a28763")
-		(property "Reference" "R13"
+		(property "Reference" "R9"
 			(at 164.084 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9473,7 +10168,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 164.338 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -9515,7 +10210,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R13")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9553,7 +10248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MOC3023:DIP762W48P254L889H508Q6"
+		(property "Footprint" "DIP762W48P254L889H508Q6:DIP762W48P254L889H508Q6"
 			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9764,14 +10459,15 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 33.02 196.85 0)
+		(property "Value" "GND_R"
+			(at 35.56 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9820,6 +10516,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x05_Pin")
+		(at 24.13 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f5544c5-ead0-4f0f-8f70-1f0760a5a7f8")
+		(property "Reference" "J5"
+			(at 24.13 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05_Pin"
+			(at 24.13 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 24.13 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 24.13 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "7e77dc14-f742-4998-8f36-c7ff61ba4f80")
+		)
+		(pin "5"
+			(uuid "391144c5-9afe-41ad-a4c6-a3f64872c4a4")
+		)
+		(pin "3"
+			(uuid "c0830a0d-3cbd-4867-a2dc-5ba29053658b")
+		)
+		(pin "1"
+			(uuid "15d3490b-f3a6-44b6-acc2-ce89f4f530f7")
+		)
+		(pin "2"
+			(uuid "16958741-1e95-4f8b-9f05-a4008962b57c")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 168.91 106.68 0)
 		(unit 1)
@@ -9851,7 +10636,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 168.91 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9901,7 +10686,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 161.29 90)
+		(at 78.74 161.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9910,8 +10695,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7a00e12-a39f-43cc-a9d3-4992745aa5b6")
-		(property "Reference" "R1"
-			(at 82.804 164.846 90)
+		(property "Reference" "R2"
+			(at 78.994 164.846 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9920,8 +10705,8 @@
 				)
 			)
 		)
-		(property "Value" "100R"
-			(at 82.804 167.386 90)
+		(property "Value" "100R, 2W"
+			(at 78.994 167.386 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9930,8 +10715,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 82.55 163.068 90)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P20.32mm_Horizontal"
+			(at 78.74 163.068 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9942,7 +10727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 161.29 0)
+			(at 78.74 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9953,7 +10738,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 161.29 0)
+			(at 78.74 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9972,131 +10757,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ESP32-C3-SuperMini:ESP32-C3-SuperMini")
-		(at 144.78 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aa658986-9bd3-44cd-834a-fb1ce0576907")
-		(property "Reference" "U1"
-			(at 147.066 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ESP32-C3-SuperMini"
-			(at 146.9233 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ESP32-C3-SuperMini:ESP32-C3-SuperMini"
-			(at 144.78 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "11"
-			(uuid "744545c9-49aa-4680-9986-2096be8c3663")
-		)
-		(pin "10"
-			(uuid "ed0e9475-0173-423a-99ea-8a98d11f53e3")
-		)
-		(pin "7"
-			(uuid "aef41e1b-2070-4f28-b203-a94f539f245f")
-		)
-		(pin "2"
-			(uuid "e63f00e8-0cf8-43ea-a5c4-10cd87de0ec3")
-		)
-		(pin "13"
-			(uuid "b8d8238c-1f0d-4b31-b056-f46e99551149")
-		)
-		(pin "1"
-			(uuid "53799d22-afec-41b6-8b47-99d4f55430b0")
-		)
-		(pin "3"
-			(uuid "fc606bcd-df4e-40f2-ae9c-d1e45ff11b7c")
-		)
-		(pin "16"
-			(uuid "1b01c5ef-3e25-457e-aa1f-9b2a11643197")
-		)
-		(pin "14"
-			(uuid "67a2d6e8-9467-4674-8cb1-95311ab0ab47")
-		)
-		(pin "4"
-			(uuid "107d64e4-900b-449f-a88c-7a39cec50ace")
-		)
-		(pin "5"
-			(uuid "d8f962c8-e238-431b-a3a4-5795270eddf6")
-		)
-		(pin "15"
-			(uuid "50b18f5f-3215-409d-bf71-c3db1e6d2900")
-		)
-		(pin "9"
-			(uuid "9d7ec974-c7ae-499f-9b20-05a14b0be222")
-		)
-		(pin "8"
-			(uuid "cce3bef2-5c8c-4e7c-96d6-37074b219bf3")
-		)
-		(pin "6"
-			(uuid "a021dc55-b3c7-440c-9cdf-f44cfeccb672")
-		)
-		(pin "12"
-			(uuid "3190c6d0-07a6-4704-94a3-e35692ea1d31")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "U1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -10134,7 +10795,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TO-220AB_STM"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 80.01 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10188,6 +10849,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 31.75 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad3342ce-43a4-4180-ad13-ff1f016e9957")
+		(property "Reference" "#PWR010"
+			(at 31.75 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 31.75 111.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03d68e92-bf80-45e1-9d02-acf30c675f34")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BC33716BU:BC33716BU")
 		(at 30.48 186.69 0)
 		(unit 1)
@@ -10221,7 +10959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "BC33716BU:TO92127P476H533-3"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
 			(at 30.48 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -10442,7 +11180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b61d28d8-8279-47b8-a9c2-cf824c54417f")
-		(property "Reference" "R9"
+		(property "Reference" "R14"
 			(at 165.1 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10464,7 +11202,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 164.338 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -10506,7 +11244,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R9")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -10514,7 +11252,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 111.76 0)
+		(at 199.39 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10524,7 +11262,7 @@
 		(dnp no)
 		(uuid "b654f152-f06b-4820-8226-bd04a01997a0")
 		(property "Reference" "#PWR016"
-			(at 195.58 118.11 0)
+			(at 199.39 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10535,7 +11273,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 115.316 0)
+			(at 199.39 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10545,7 +11283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 111.76 0)
+			(at 199.39 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10556,7 +11294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 111.76 0)
+			(at 199.39 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +11305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 111.76 0)
+			(at 199.39 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10668,6 +11406,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 187.96 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbee0f7f-f0e0-428b-aed9-20a2b6631e2a")
+		(property "Reference" "J4"
+			(at 190.5 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 190.5 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 187.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 187.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "070dfe61-b4b8-42cb-9a85-af21e70f821a")
+		)
+		(pin "2"
+			(uuid "862ba697-8292-4360-af41-a41ae24bfc86")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 39.37 67.31 0)
 		(unit 1)
@@ -10678,7 +11498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc4a2ffc-0e3a-46e4-aa58-bafb5f07efc1")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 38.1 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10700,7 +11520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W5.0mm_P15.00mm_FKS3_FKP3"
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4"
 			(at 40.3352 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10742,7 +11562,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10759,7 +11579,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf9e6ce7-e485-4e2d-a459-7510be557e3b")
-		(property "Reference" "R2"
+		(property "Reference" "R5"
 			(at 34.29 78.232 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10769,7 +11589,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22k, 2W"
 			(at 34.29 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10779,7 +11599,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P20.32mm_Horizontal"
 			(at 34.29 84.328 90)
 			(hide yes)
 			(show_name no)
@@ -10821,7 +11641,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R2")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10829,7 +11649,7 @@
 	)
 	(symbol
 		(lib_id "Isolator:H11AA1")
-		(at 45.72 85.09 0)
+		(at 50.8 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10839,7 +11659,7 @@
 		(dnp no)
 		(uuid "c028160f-b027-4f0d-a540-2200f1607cb2")
 		(property "Reference" "U2"
-			(at 45.72 80.518 0)
+			(at 50.8 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10849,7 +11669,7 @@
 			)
 		)
 		(property "Value" "H11AA1"
-			(at 45.72 78.74 0)
+			(at 50.8 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10859,7 +11679,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-6_W7.62mm"
-			(at 33.274 90.043 0)
+			(at 38.354 90.043 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10872,7 +11692,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/83608/h11aa1.pdf"
-			(at 65.024 69.088 0)
+			(at 70.104 69.088 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10884,7 +11704,7 @@
 			)
 		)
 		(property "Description" "AC/DC NPN Optocoupler, DIP-6"
-			(at 45.72 85.09 0)
+			(at 50.8 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10923,7 +11743,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 27.94 27.94 0)
+		(at 27.94 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10934,7 +11754,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0cc2021-d33f-4797-b7c7-8bd84b30e1d3")
 		(property "Reference" "F1"
-			(at 30.48 26.6699 0)
+			(at 30.48 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10945,7 +11765,7 @@
 			)
 		)
 		(property "Value" "2A, 250 VAC  (slow-blow)"
-			(at 30.48 29.2099 0)
+			(at 30.48 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10955,8 +11775,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
-			(at 26.162 27.94 90)
+		(property "Footprint" "Fuse:Fuseholder_Clip-6.3x32mm_Littelfuse_122_Inline_P34.21x7.62mm_D2.54mm_Horizontal"
+			(at 26.162 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10967,7 +11787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 27.94 0)
+			(at 27.94 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10978,7 +11798,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 27.94 27.94 0)
+			(at 27.94 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11015,7 +11835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0fab255-07f6-4e52-92fe-7b15f32e1212")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 76.2 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11026,7 +11846,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k, 2W"
 			(at 76.2 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11037,7 +11857,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P20.32mm_Horizontal"
 			(at 71.882 138.43 90)
 			(hide yes)
 			(show_name no)
@@ -11079,85 +11899,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 175.26 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c308fce7-7766-47f1-9240-f631f43c4f3f")
-		(property "Reference" "TP2"
-			(at 173.736 80.264 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3.3V TestPoint"
-			(at 169.926 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 175.26 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1c97094-2917-48a8-be46-c476d244249a")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "TP2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -11165,7 +11907,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 78.74 90)
+		(at 123.19 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11174,8 +11916,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c84ff4b8-950f-4620-acd0-27419fe4cfb0")
-		(property "Reference" "R14"
-			(at 128.524 77.216 0)
+		(property "Reference" "R13"
+			(at 122.174 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11186,7 +11928,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 130.81 77.216 0)
+			(at 124.46 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11196,8 +11938,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MOC3023:DIP762W48P254L889H508Q6"
-			(at 129.54 80.518 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 123.19 80.518 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11208,7 +11950,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 78.74 0)
+			(at 123.19 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11219,7 +11961,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 78.74 0)
+			(at 123.19 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11238,7 +11980,85 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R14")
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 13.97 125.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8f6b898-b6ef-4dc5-80da-56bdd72eb31c")
+		(property "Reference" "J8"
+			(at 15.24 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 15.24 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
+			(at 13.97 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 13.97 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 13.97 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1279c67-e618-417b-922c-f3c8a9a8797a")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -11255,7 +12075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0d60d02-8b53-4424-976b-50e42482b28d")
-		(property "Reference" "R11"
+		(property "Reference" "R10"
 			(at 124.714 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11277,7 +12097,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 124.968 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -11319,15 +12139,15 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R11")
+					(reference "R10")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 210.82 104.14 0)
+		(lib_id "ESP32-C3-SuperMini:ESP32-C3-SuperMini")
+		(at 144.78 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11336,9 +12156,20 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d308bb08-d089-4a30-b2ea-c7d4b1a13791")
-		(property "Reference" "J6"
-			(at 213.36 102.8699 0)
+		(uuid "d26bb98e-d85f-425b-89e7-463e882e047f")
+		(property "Reference" "U1"
+			(at 147.066 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32-C3-SuperMini"
+			(at 146.9233 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11348,19 +12179,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NTC -"
-			(at 213.36 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 104.14 0)
+		(property "Footprint" "ESP32-C3-SuperMini:ESP32-C3-SuperMini"
+			(at 144.78 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11371,7 +12191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 104.14 0)
+			(at 144.78 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11381,8 +12201,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 210.82 104.14 0)
+		(property "Description" ""
+			(at 144.78 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11391,93 +12211,59 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "8"
+			(uuid "111a870d-e699-49a0-ab71-531375da62b7")
+		)
+		(pin "9"
+			(uuid "d5a695d4-6d12-4829-90a5-a8ff84fb5124")
+		)
+		(pin "10"
+			(uuid "d575563c-c49b-43a6-8dc2-be700d9e3dab")
+		)
+		(pin "11"
+			(uuid "e8ae9068-9577-4b6b-8980-439eb6b11be6")
+		)
+		(pin "12"
+			(uuid "2f198c55-6868-4a52-ab8e-13af1e2ac48e")
+		)
+		(pin "13"
+			(uuid "eac5fd42-23b3-4331-ae63-b9583425291e")
+		)
+		(pin "14"
+			(uuid "c08e8402-f5fd-4157-98cc-772e0249fb5d")
+		)
+		(pin "15"
+			(uuid "bc81bb82-dfec-492f-82c5-8505858f6f58")
+		)
+		(pin "16"
+			(uuid "2342037c-00c6-4c84-8651-39ac56597feb")
+		)
+		(pin "2"
+			(uuid "fd03196c-ce47-4b76-8f77-3e25cbf000cb")
+		)
+		(pin "3"
+			(uuid "f97f4665-de88-4126-85a8-a14609f324d1")
+		)
+		(pin "4"
+			(uuid "4161242f-3e4c-490b-b599-a515969234e3")
+		)
+		(pin "5"
+			(uuid "26083aa9-b26a-440a-8e52-0c623587e29d")
+		)
+		(pin "6"
+			(uuid "9182af23-c403-4d2f-9178-6154b21ff58f")
+		)
+		(pin "7"
+			(uuid "46582df4-41d5-4a98-b206-c787614d4fcb")
 		)
 		(pin "1"
-			(uuid "af28b5fb-be62-4d36-8607-7391e82fd049")
+			(uuid "39b6e1c3-ddcc-4195-bd20-99531c8c8aae")
 		)
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 204.47 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d89add33-f082-4a90-affc-581f588a5958")
-		(property "Reference" "J1"
-			(at 207.01 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Brown Wire"
-			(at 207.01 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 204.47 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca6245c2-25dc-47b3-a505-3286286f17e1")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J1")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -11562,7 +12348,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 119.38 78.74 180)
+		(at 113.03 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11573,7 +12359,7 @@
 		(fields_autoplaced yes)
 		(uuid "da0ea5cc-eea6-45df-adc6-234bdfbb9ad9")
 		(property "Reference" "D3"
-			(at 120.9675 71.12 0)
+			(at 114.6175 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11583,7 +12369,7 @@
 			)
 		)
 		(property "Value" "5V LED"
-			(at 120.9675 73.66 0)
+			(at 114.6175 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11592,8 +12378,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 119.38 78.74 0)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11604,7 +12390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 78.74 0)
+			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11615,7 +12401,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 119.38 78.74 0)
+			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11626,7 +12412,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 119.38 78.74 0)
+			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11682,7 +12468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W5.0mm_P15.00mm_FKS3_FKP3"
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4"
 			(at 93.98 160.3248 0)
 			(hide yes)
 			(show_name no)
@@ -11809,7 +12595,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 111.76 0)
+		(at 186.69 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11819,7 +12605,7 @@
 		(dnp no)
 		(uuid "e58842f8-986e-497d-b60e-c765c0d6bb84")
 		(property "Reference" "#PWR017"
-			(at 182.88 118.11 0)
+			(at 186.69 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11830,7 +12616,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 115.316 0)
+			(at 186.69 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11840,7 +12626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 111.76 0)
+			(at 186.69 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11851,7 +12637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 111.76 0)
+			(at 186.69 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11862,7 +12648,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 111.76 0)
+			(at 186.69 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11885,8 +12671,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 15.24 111.76 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e98a7f7d-9c7e-4b52-b381-1abf0c1b674c")
+		(property "Reference" "J7"
+			(at 13.97 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 13.716 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
+			(at 15.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 15.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03df275b-7617-4883-899c-099ca853c5d3")
+		)
+		(instances
+			(project "CeilingFanController"
+				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "B72214S0151K101:B72214S0151K101")
-		(at 20.32 43.18 0)
+		(at 20.32 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11896,7 +12760,7 @@
 		(dnp no)
 		(uuid "eeffa9ad-9668-495a-81aa-0e23d98d71cc")
 		(property "Reference" "RV1"
-			(at 30.226 38.862 0)
+			(at 30.226 46.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11906,7 +12770,7 @@
 			)
 		)
 		(property "Value" "B72214S0151K101"
-			(at 37.338 40.64 0)
+			(at 37.338 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11916,7 +12780,7 @@
 			)
 		)
 		(property "Footprint" "B72214S0151K101:VAR_B72214S0151K101"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11928,7 +12792,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11939,7 +12803,7 @@
 			)
 		)
 		(property "Description" "240 V 4.5 kA Varistor 1 Circuit Through Hole Disc 14mm"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11951,7 +12815,7 @@
 			)
 		)
 		(property "MF" "EPCOS"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11963,7 +12827,7 @@
 			)
 		)
 		(property "Package" "Disc-14 EPCOS"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11975,7 +12839,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11987,7 +12851,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/B72214S0151K101/EPCOS/view-part/?ref=eda"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11999,7 +12863,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12011,7 +12875,7 @@
 			)
 		)
 		(property "PARTREV" "2018-10"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,7 +12887,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B72214S0151K101/EPCOS/view-part/?ref=snap"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12035,7 +12899,7 @@
 			)
 		)
 		(property "MP" "B72214S0151K101"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12047,7 +12911,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12059,7 +12923,7 @@
 			)
 		)
 		(property "MANUFACTURER" "TDK"
-			(at 20.32 43.18 0)
+			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12096,7 +12960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efb124d7-04b1-4c7d-9879-ed1ee4b1e7e0")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 117.094 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12118,7 +12982,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 117.348 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -12160,7 +13024,7 @@
 		(instances
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -12239,85 +13103,6 @@
 			(project "CeilingFanController"
 				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x01")
-		(at 204.47 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd17f1d0-31c9-4985-bb6b-a6f5f3fc058c")
-		(property "Reference" "J4"
-			(at 207.01 134.6199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Ground"
-			(at 207.01 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 204.47 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f62c7c8-1e09-4363-8294-e273e9d0b1b4")
-		)
-		(instances
-			(project "CeilingFanController"
-				(path "/c6ef6873-2c39-4d7e-8fa6-7424e666c4b8"
-					(reference "J4")
 					(unit 1)
 				)
 			)
